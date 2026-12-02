@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T11:47:50.789Z",
+  "updatedAt": "2026-12-02T23:59:58.532Z",
   "promoCodes": [
     {
       "code": "RELEASE2026",
@@ -149,6 +149,22 @@
       "luckBoostMinutes": 120,
       "specialCases": {
         "case_black_friday": 1
+      }
+    },
+    {
+      "code": "XMAS2026",
+      "description": "Christmas 2026 Winter Solstice Bundle!",
+      "isActive": true,
+      "validFrom": "2026-12-01T00:00:00Z",
+      "expiresAt": "2027-01-05T23:59:59Z",
+      "coins": 1000,
+      "keys": 5,
+      "scrap": 500,
+      "collectionPasses": 2,
+      "vipPoints": 0.25,
+      "exp": 1500,
+      "specialCases": {
+        "case_christmas": 1
       }
     }
   ]
