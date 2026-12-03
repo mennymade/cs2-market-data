@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T23:59:58.532Z",
+  "updatedAt": "2026-12-03T00:06:40.114Z",
   "promoCodes": [
     {
       "code": "RELEASE2026",
@@ -157,12 +157,12 @@
       "isActive": true,
       "validFrom": "2026-12-01T00:00:00Z",
       "expiresAt": "2027-01-05T23:59:59Z",
-      "coins": 1000,
-      "keys": 5,
-      "scrap": 500,
+      "coins": 1225,
+      "keys": 25,
+      "scrap": 1225,
       "collectionPasses": 2,
-      "vipPoints": 0.25,
-      "exp": 1500,
+      "vipPoints": 12,
+      "exp": 1225,
       "specialCases": {
         "case_christmas": 1
       }
