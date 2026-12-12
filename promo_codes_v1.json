@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T13:03:12.365Z",
+  "updatedAt": "2026-12-12T13:05:47.865Z",
   "promoCodes": [
     {
       "code": "RELEASE2026",
@@ -157,7 +157,10 @@
       "isActive": true,
       "vipPoints": 20,
       "keys": 25,
-      "coins": 1000
+      "coins": 1000,
+      "specialCases": {
+        "case_monthsary_founders": 1
+      }
     },
     {
       "code": "XMAS2026",
