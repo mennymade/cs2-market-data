@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-04T00:00:00Z",
+  "updatedAt": "2026-12-23T10:11:01Z",
   "specialCases": [
     {
       "id": "case_welcome",
@@ -602,6 +602,35 @@
           "skin": "MAC-10 | Ultraviolet",
           "rarity": "CLASSIFIED",
           "dropChance": 0.125
+        }
+      ]
+    },
+    {
+      "id": "case_emerald_crown",
+      "name": "Emerald Crown Case",
+      "description": "Christmas 2026 exclusive. One guaranteed Factory New Emerald finish. Four drops, each with a 25% chance.",
+      "minFloatOverride": 0.0001,
+      "maxFloatOverride": 0.0649,
+      "items": [
+        {
+          "skin": "★ Specialist Gloves | Emerald Web",
+          "rarity": "SPECIAL_KNIFE",
+          "dropChance": 0.25
+        },
+        {
+          "skin": "★ Hydra Gloves | Emerald",
+          "rarity": "SPECIAL_KNIFE",
+          "dropChance": 0.25
+        },
+        {
+          "skin": "Desert Eagle | Emerald Jörmungandr",
+          "rarity": "COVERT",
+          "dropChance": 0.25
+        },
+        {
+          "skin": "P90 | Emerald Dragon",
+          "rarity": "CLASSIFIED",
+          "dropChance": 0.25
         }
       ]
     },

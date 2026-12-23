@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T10:08:36.042Z",
+  "updatedAt": "2026-12-23T10:12:37.555Z",
   "promoCodes": [
     {
       "code": "RELEASE2026",
@@ -180,14 +180,14 @@
     },
     {
       "code": "MERRY25",
-      "description": "Merry Christmas! Enjoy 25 keys, 1,225 coins and a Winter Solstice Case.",
+      "description": "Merry Christmas! Enjoy 100 keys, 5,000 coins and an Emerald Crown Case.",
       "isActive": true,
       "validFrom": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-27T15:59:59Z",
-      "coins": 1225,
-      "keys": 25,
+      "coins": 5000,
+      "keys": 100,
       "specialCases": {
-        "case_christmas": 1
+        "case_emerald_crown": 1
       }
     },
     {
