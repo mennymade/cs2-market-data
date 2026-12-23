@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T13:05:47.865Z",
+  "updatedAt": "2026-12-23T10:08:36.042Z",
   "promoCodes": [
     {
       "code": "RELEASE2026",
@@ -174,6 +174,18 @@
       "collectionPasses": 2,
       "vipPoints": 12,
       "exp": 1225,
+      "specialCases": {
+        "case_christmas": 1
+      }
+    },
+    {
+      "code": "MERRY25",
+      "description": "Merry Christmas! Enjoy 25 keys, 1,225 coins and a Winter Solstice Case.",
+      "isActive": true,
+      "validFrom": "2026-12-22T16:00:00Z",
+      "expiresAt": "2026-12-27T15:59:59Z",
+      "coins": 1225,
+      "keys": 25,
       "specialCases": {
         "case_christmas": 1
       }
