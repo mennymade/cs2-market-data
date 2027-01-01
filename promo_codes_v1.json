@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T10:12:37.555Z",
+  "updatedAt": "2027-01-01T14:37:01.529Z",
   "promoCodes": [
     {
       "code": "RELEASE2026",
@@ -188,6 +188,21 @@
       "keys": 100,
       "specialCases": {
         "case_emerald_crown": 1
+      }
+    },
+    {
+      "code": "NEWYEAR2027",
+      "description": "New Year 2027 Midnight Fireworks Bundle!",
+      "isActive": true,
+      "validFrom": "2026-12-28T00:00:00Z",
+      "expiresAt": "2027-01-15T23:59:59Z",
+      "coins": 2027,
+      "keys": 27,
+      "luckBoostPercent": 27,
+      "luckBoostMinutes": 120,
+      "specialCases": {
+        "case_new_year": 1,
+        "case_2026": 1
       }
     },
     {
